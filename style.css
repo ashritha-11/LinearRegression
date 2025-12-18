@@ -1,0 +1,143 @@
+/* ---------- App Background ---------- */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #020617 0%,
+        #0f172a 50%,
+        #020617 100%
+    );
+    min-height: 100vh;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    padding: 20px;
+}
+
+/* ---------- Card ---------- */
+.card {
+    position: relative;
+    background: linear-gradient(
+        135deg,
+        #0f172a 0%,
+        #020617 100%
+    );
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 28px;
+    color: #e5e7eb;
+    box-shadow:
+        0 16px 36px rgba(0, 0, 0, 0.7),
+        inset 0 1px 0 rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(6px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ---------- Gradient Border ---------- */
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 2px;
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        #22d3ee,
+        #a855f7
+    );
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+/* ---------- Hover Effect ---------- */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 24px 50px rgba(0, 0, 0, 0.85);
+}
+
+/* ---------- Headings ---------- */
+h1, h2, h3 {
+    color: #f8fafc;
+    letter-spacing: -0.4px;
+}
+
+p {
+    color: #cbd5e1;
+}
+
+/* ---------- Metric Containers ---------- */
+div[data-testid="metric-container"] {
+    background: linear-gradient(
+        135deg,
+        #020617,
+        #0f172a
+    );
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow:
+        0 10px 22px rgba(0, 0, 0, 0.75);
+    color: #f8fafc;
+    transition: transform 0.25s ease;
+}
+
+div[data-testid="metric-container"]:hover {
+    transform: scale(1.04);
+}
+
+/* Metric label text */
+div[data-testid="metric-container"] label {
+    color: #c7d2fe;
+    font-weight: 500;
+}
+
+/* ---------- Prediction Box ---------- */
+.prediction-box {
+    background: linear-gradient(
+        135deg,
+        #1f8363,
+        #14532d
+    );
+    padding: 24px;
+    border-radius: 16px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #ecfdf5;
+    margin-top: 18px;
+    box-shadow:
+        0 12px 26px rgba(0, 0, 0, 0.75);
+}
+
+/* ---------- Hover Effects ---------- */
+.prediction-box:hover {
+    filter: brightness(1.06);
+}
+
+/* ---------- Dataframe ---------- */
+.stDataFrame {
+    background-color: #020617;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+/* ---------- Plots ---------- */
+canvas,
+svg {
+    background-color: #020617;
+    border-radius: 14px;
+}
+
+/* ---------- Scrollbar ---------- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        #22d3ee,
+        #a855f7
+    );
+    border-radius: 10px;
+}
